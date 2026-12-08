@@ -1,0 +1,69 @@
+{
+  "description": "Development dataset with 16 messages, four in each category.",
+  "messages": [
+    {
+      "message": "When is the final mathematics exam?",
+      "expected_category": "academic"
+    },
+    {
+      "message": "Can you explain the assignment submission deadline?",
+      "expected_category": "academic"
+    },
+    {
+      "message": "I want to know my attendance percentage for this course.",
+      "expected_category": "academic"
+    },
+    {
+      "message": "Where can I find the updated course syllabus?",
+      "expected_category": "academic"
+    },
+    {
+      "message": "How do I apply for a bonafide certificate?",
+      "expected_category": "administrative"
+    },
+    {
+      "message": "I need to correct my address in the college records.",
+      "expected_category": "administrative"
+    },
+    {
+      "message": "When is the last date to pay my semester fees?",
+      "expected_category": "administrative"
+    },
+    {
+      "message": "I lost my college ID card. How can I get a replacement?",
+      "expected_category": "administrative"
+    },
+    {
+      "message": "The student portal gives an error and I cannot sign in.",
+      "expected_category": "technical"
+    },
+    {
+      "message": "The classroom printer is not working.",
+      "expected_category": "technical"
+    },
+    {
+      "message": "How do I connect my laptop to campus Wi-Fi?",
+      "expected_category": "technical"
+    },
+    {
+      "message": "The student portal software crashes whenever I open it.",
+      "expected_category": "technical"
+    },
+    {
+      "message": "The microscope in the biology laboratory is not working.",
+      "expected_category": "laboratory"
+    },
+    {
+      "message": "I need to book the chemistry lab for a practical experiment.",
+      "expected_category": "laboratory"
+    },
+    {
+      "message": "There is a chemical spill in the laboratory; please send help.",
+      "expected_category": "laboratory"
+    },
+    {
+      "message": "The electronics lab equipment is unavailable for our experiment.",
+      "expected_category": "laboratory"
+    }
+  ]
+}

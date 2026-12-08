@@ -1,0 +1,21 @@
+{
+  "description": "Separate held-out examples for additional evaluation.",
+  "messages": [
+    {
+      "message": "My professor changed the date of our physics test. Where can I confirm it?",
+      "expected_category": "academic"
+    },
+    {
+      "message": "I paid my tuition but the payment receipt is missing from my account.",
+      "expected_category": "administrative"
+    },
+    {
+      "message": "I am locked out of the campus learning website.",
+      "expected_category": "technical"
+    },
+    {
+      "message": "The fume hood alarm is sounding in the chemistry lab.",
+      "expected_category": "laboratory"
+    }
+  ]
+}
